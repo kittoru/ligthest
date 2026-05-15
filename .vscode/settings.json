@@ -1,0 +1,57 @@
+{
+  "[json]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+
+  "[javascript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+
+  "[typescript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+
+  "[html]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+
+  "[typescriptreact]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+
+  "[css]": {
+    "editor.formatOnSave": true,
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+
+  "css.validate": false,
+  "scss.validate": false,
+  "stylelint.validate": ["css", "scss"],
+  "eslint.format.enable": false,
+  "git.suggestSmartCommit": false,
+  "editor.codeActionsOnSave": {
+    "source.fixAll": "explicit",
+    "source.fixAll.eslint": "explicit"
+  },
+  "editor.unicodeHighlight.allowedLocales": {
+    "ru": true
+  },
+
+  "prettier.configPath": "./.prettierrc",
+  "tailwindCSS.classAttributes": [
+    "class",
+    "className",
+    "ngClass",
+    "class:list",
+    "classNames",
+    ".*ClassName*",
+    ".*ClassNames*",
+    ".*Styles*",
+    ".*Classes*"
+  ],
+  "tailwindCSS.experimental.classRegex": [
+    "className: ['\"](.+?)['\"]",
+    "classNames: ['\"](.+?)['\"]"
+  ],
+  "debug.javascript.autoAttachFilter": "disabled"
+}
