@@ -24,6 +24,7 @@ ReactDom: v19.2.4
 Next: v16.2.6
 tailwindcss: v4
 typescript: v5
+ui: shadcn/ui
 
 used FSD and app routing
 
