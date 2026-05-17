@@ -1,9 +1,10 @@
-import { FC } from "react";
+import { Header } from '@/widgets/Header'
+import { FC } from 'react'
 
-export const Home: FC  = () => {
+export const Home: FC = () => {
   return (
     <div>
-      Home
+      <Header />
     </div>
-  );
+  )
 }
